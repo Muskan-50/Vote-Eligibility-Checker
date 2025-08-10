@@ -1,0 +1,44 @@
+.card {
+    border: 2px solid #38bdf8;
+}
+
+
+.form-control {
+    border: 2px solid #38bdf8;
+    border-radius: 20px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #a5b4fc;
+    /* Lavender Blue */
+    box-shadow: 0 0 0 0.2rem #a5b4fc
+}
+
+
+.btn-vote {
+    background-color: #15a7d4;
+
+    color: white;
+    font-weight: bold;
+}
+
+.btn-vote:hover {
+    background-color: #85aae0;
+}
+
+.alert-eligible {
+    background-color: #b1d4c4;
+    /* Mint Green */
+    color: #065f46;
+    border: 2px solid #abc9be;
+    border-radius: 10px;
+}
+
+.alert-not-eligible {
+    background-color: #fecdd3;
+    /* Rose Pink */
+    color: #e6819d;
+    border: 2px solid #fb7185;
+    border-radius: 10px;
+}
